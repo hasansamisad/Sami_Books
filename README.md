@@ -67,10 +67,6 @@ Assim que o Docker inicializar os containers com sucesso, os serviços estarão 
 ```Plaintext
 ├── livraria-api/          # Servidor Node.js, Sequelize ORM, Models e Validações (Backend)
 ├── livraria-frontend/     # Aplicação React, Componentes Reativos e Tailwind CSS (Frontend)
-│   ├── src/
-│   │   ├── components/    # Elementos de UI isolados e reutilizáveis (CardLivro, TabelaDados)
-│   │   ├── pages/         # Telas da aplicação (HomeCatalogo, DetalhesLivro, LoginPainel)
-│   │   └── routes/        # Arquitetura e guardas de segurança do React Router Dom
 └── docker-compose.yml     # Orquestração multi-container de desenvolvimento
 ```
 
